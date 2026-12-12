@@ -1,4 +1,4 @@
-<img src="https://i.postimg.cc/Dw1DjWQG/port-li.png" alt="vitto banner" />
+<img src="https://i.postimg.cc/7wTzkKF7/port-li.png" alt="vitto banner" />
 
 # Alexander Assón — Vitto
 
