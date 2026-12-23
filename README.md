@@ -1,116 +1,111 @@
+<div align="center">
  <img src="https://i.postimg.cc/7wTzkKF7/port-li.png" alt="Vitto banner" />
-
+ 
 # Alexander Assón — Vitto
 
-**Full-Stack & Backend Engineer | TypeScript · Node.js · Python · Data & Automation**
+### Backend Engineer
+`TypeScript` · `Node.js` · `Python` · `PostgreSQL` · `System Design`
 
-I build web applications, backend systems, integrations, and automation tools focused on solving practical problems.
+I build backend applications focused on reliable APIs, data consistency, asynchronous processing, and maintainable architecture.
 
-My experience spans frontend development, backend engineering, data processing, and internal business tools. I enjoy working across the stack, with a particular interest in backend architecture, reliable data flows, API integrations, and maintainable software.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devvitto/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://devvitto.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vitto.jsx@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-Contact-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/vasny)
 
-Based in Mendoza, Argentina. Open to remote opportunities and freelance projects.
+📍 Mendoza, Argentina (GMT-3) · **English C1** · Open to Remote Opportunities
 
----
-
-## 🛠️ Tech Stack
-
-**Backend Development**
-
-Node.js · NestJS · Express.js · TypeScript · Python · REST APIs
-
-**Databases & Data**
-
-PostgreSQL · MySQL · MongoDB · Redis · Prisma · Pandas · NumPy
-
-**Background Processing & Architecture**
-
-BullMQ · RabbitMQ · Redis · Event-driven systems · Transactional Outbox · Idempotent processing
-
-**Frontend Development**
-
-React · Next.js · Vue.js · Nuxt.js · TypeScript · Pinia · Tailwind CSS
-
-**Automation & Computer Vision**
-
-Python · Selenium · PyAutoGUI · Tesseract OCR · OpenCV · OpenPyXL
-
-**DevOps & Engineering Tools**
-
-Docker · Git · GitHub Actions · Linux · Postman · Prometheus · Pino
-
-**AI Development Tools**
-
-GitHub Copilot · Cursor · Claude · Gemini · OpenAI API
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## About Me
 
-### [Job Tracker](https://github.com/VittoLym/Job_Tracker)
+Software developer focused on **backend engineering**, with hands-on experience building APIs, data-driven tools, and business automations. I also have frontend experience, which helps me work effectively across system boundaries, though my professional direction is firmly focused on backend systems.
 
-**Personal Full-Stack Application · In Development**
-
-A job application tracking platform designed to centralize recruitment processes and automate application tracking through Gmail integration.
-
-- Gmail integration for detecting application confirmations and recruitment status updates.
-- Idempotent email processing to prevent duplicate applications.
-- Transactional Outbox pattern for reliable event persistence and asynchronous processing.
-- Background jobs and retry handling with BullMQ and Redis.
-- REST API built with NestJS, PostgreSQL, and Prisma.
-- Frontend built with Vue 3, TypeScript, and Pinia.
-
-**Stack:** NestJS · TypeScript · PostgreSQL · Prisma · Redis · BullMQ · Vue 3 · Docker · Jest
-
-[Repository](https://github.com/VittoLym/Job_Tracker) · [Live Demo](https://jobsstracker.netlify.app/)
-
-### [Scalable Ecommerce API](https://github.com/VittoLym/Scalable_ecommerce_api)
-
-**Backend Engineering**
-
-An ecommerce backend project focused on API development and asynchronous event processing.
-
-- Backend implementation with NestJS and TypeScript.
-- Data persistence using Prisma.
-- Redis and RabbitMQ integration for messaging and background processing.
-
-**Stack:** NestJS · TypeScript · Prisma · Redis · RabbitMQ
-
-### [Insights Engine](https://github.com/VittoLym/insights_engine)
-
-**Data Processing & AI Integration**
-
-An automation project that analyzes GitHub repositories and generates content for multiple publishing platforms using Gemini.
-
-- GitHub repository data processing.
-- LLM integration for content generation.
-- Automated publishing workflows targeting four platforms.
-
-**Stack:** Python · Gemini API · GitHub API · Automation
-
-### [Zeroloop Extension](https://github.com/VittoLym/zeroloop-extension)
-
-**Browser Extension · AI Integration**
-
-A Chrome Extension built with Manifest V3 that analyzes LinkedIn job descriptions and helps generate tailored CVs and cover letters.
-
-- Job description analysis.
-- AI-assisted document generation.
-- Chrome Extension architecture using Manifest V3.
-
-**Stack:** JavaScript · Chrome Extensions API · OpenAI API
+- **Backend Engineering:** API design, data modeling, database transactions, authentication, and clean architecture.
+- **Distributed Systems:** Asynchronous processing, messaging, idempotency, concurrency control, and failure handling.
+- **Data & Automation:** Data extraction, integrations, workflow automation, and Python-based tooling.
+- **Software Quality:** Automated testing, observability, maintainability, and pragmatic engineering trade-offs.
 
 ---
 
-## 📊 Technologies
+## Featured Projects
 
-[![My Skills](https://skillicons.dev/icons?i=nodejs,nestjs,ts,python,postgres,mysql,mongodb,redis,docker,react,vue,nextjs,nuxtjs,tailwind,git,linux&perline=8)](https://skillicons.dev)
+### 1. Job Tracker
+**Full-Stack Application · In Development** — [Repository](https://github.com/VittoLym/Job_Tracker) · [Live Demo](https://jobsstracker.netlify.app/)
+
+Centralizes job applications and integrates with Gmail to detect confirmations and recruitment status updates automatically.
+
+- **Idempotent Processing:** Prevents duplicate application records when processing repeated Gmail messages.
+- **Transactional Outbox:** Persists business events atomically alongside database updates.
+- **Resilient Queues:** Handles scheduled jobs, retries, and failures using BullMQ and Redis.
+- **Data Consistency:** Coordinates updates, history, and events inside PostgreSQL transactions.
+- **Architecture:** NestJS REST API paired with a Vue 3 + Pinia frontend.
+
+`NestJS` `TypeScript` `PostgreSQL` `Prisma` `Redis` `BullMQ` `Vue 3` `Docker` `Jest`
+
+### 2. Scalable E-Commerce API
+**Multi-Service Backend Architecture** — [Repository](https://github.com/VittoLym/Scalable_ecommerce_api)
+
+A multi-service e-commerce backend exploring service communication, authentication, async messaging, and data consistency.
+
+- **Concurrency Control:** Implements atomic stock reservation to prevent overselling.
+- **Hybrid Communication:** Combines synchronous HTTP with asynchronous RabbitMQ messaging.
+- **Auth & Security:** Includes refresh token rotation, session revocation, and audit logging.
+- **Data Ownership:** Separates PostgreSQL databases across core services.
+- **Testing & CI:** Automated test suites and workflows via Jest and GitHub Actions.
+
+`NestJS` `TypeScript` `Prisma` `PostgreSQL` `RabbitMQ` `Redis` `Docker` `Jest`
+
+### 3. Insights Engine
+**Repository Analysis & Developer Automation** — [Repository](https://github.com/VittoLym/insights_engine)
+
+A Python tool that analyzes GitHub repositories and turns engineering decisions and code patterns into technical content drafts.
+
+- **Static Analysis:** Extracts and evaluates code patterns across multiple languages.
+- **LLM Integration:** Generates technical posts and threads with configurable providers.
+- **Human-in-the-Loop:** Reviews and validates drafts before publication.
+- **Automated Visuals:** Renders code snippets as images using Playwright.
+
+`Python` `Gemini API` `GitHub API` `Playwright` `Automation`
+
+### 4. ZeroLoop Job Hunter
+**Chrome Extension · Manifest V3** — [Repository](https://github.com/VittoLym/zeroloop-extension)
+
+Extracts job details from LinkedIn listings to streamline discovery and provide an initial job-matching experience.
+
+- **Robust Extraction:** Parses DOM data with fallback selectors across LinkedIn pages.
+- **User Experience:** Floating analysis panel, side panel, and local profile storage.
+- **Extensible Design:** Rule-based matching today, with backend integration planned.
+
+`JavaScript` `Chrome Extensions API` `Manifest V3`
 
 ---
 
-## 📬 Contact
+## Technical Toolkit
 
-<a href="https://www.linkedin.com/in/devvitto/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:vitto.jsx@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://devitto.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" /></a>
-<a href="https://t.me/vasny" target="_blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+| Area | Technologies |
+| :--- | :--- |
+| **Backend** | Node.js, NestJS, Express, TypeScript, Python, REST APIs |
+| **Databases** | PostgreSQL, MySQL, MongoDB, Redis, Prisma |
+| **Async & Architecture** | RabbitMQ, BullMQ, Event-Driven Architecture, Transactional Outbox, Idempotency |
+| **Frontend** | React, Next.js, Vue, Nuxt, Pinia, Tailwind CSS |
+| **Data & Automation** | Pandas, NumPy, Selenium, Playwright, OpenCV, Tesseract |
+| **DevOps & Observability** | Docker, Git, GitHub Actions, Linux, Prometheus, Pino |
+| **AI & Developer Tools** | OpenAI API, Gemini API, Claude, GitHub Copilot, Cursor |
 
+---
+
+## Education & Certifications
+
+- **Systems Engineering** — Universidad Champagnat *(4th Year · Expected Graduation: 2027)*
+- **AI Fluency** — Anthropic
+
+---
+
+<div align="center">
+
+*Focused on taking ownership of complex backend systems, sound technical decisions, and reliable software.*
+
+</div>
