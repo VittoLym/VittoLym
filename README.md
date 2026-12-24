@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://i.postimg.cc/7wTzkKF7/port-li.png" alt="Vitto banner" />
+<img src="https://i.postimg.cc/yxRBMv97/backend-engineer.jpg" alt="Vitto banner" />
 
 # Alexander Assón — Vitto
 
