@@ -1,19 +1,20 @@
-<div align="center">
- <img src="https://i.postimg.cc/7wTzkKF7/port-li.png" alt="Vitto banner" />
- 
+ <div align="center">
+
+<img src="https://i.postimg.cc/7wTzkKF7/port-li.png" alt="Vitto banner" />
+
 # Alexander Assón — Vitto
 
 ### Backend Engineer
-`TypeScript` · `Node.js` · `Python` · `PostgreSQL` · `System Design`
 
-I build backend applications focused on reliable APIs, data consistency, asynchronous processing, and maintainable architecture.
+`TypeScript` · `Node.js` · `NestJS` · `Python` · `PostgreSQL`
+
+Building reliable APIs, integrations and backend systems with a focus on data consistency, asynchronous processing and maintainable architecture.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devvitto/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://devvitto.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-202522?style=flat-square&logo=googlechrome&logoColor=white)](https://devvitto.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vitto.jsx@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-Contact-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/vasny)
 
-📍 Mendoza, Argentina (GMT-3) · **English C1** · Open to Remote Opportunities
+📍 Mendoza, Argentina · English C1 · Open to Remote Opportunities
 
 </div>
 
@@ -21,63 +22,82 @@ I build backend applications focused on reliable APIs, data consistency, asynchr
 
 ## About Me
 
-Software developer focused on **backend engineering**, with hands-on experience building APIs, data-driven tools, and business automations. I also have frontend experience, which helps me work effectively across system boundaries, though my professional direction is firmly focused on backend systems.
+I'm a Backend Engineer with experience in software development, technical audits, business automation and data-driven applications.
 
-- **Backend Engineering:** API design, data modeling, database transactions, authentication, and clean architecture.
-- **Distributed Systems:** Asynchronous processing, messaging, idempotency, concurrency control, and failure handling.
-- **Data & Automation:** Data extraction, integrations, workflow automation, and Python-based tooling.
-- **Software Quality:** Automated testing, observability, maintainability, and pragmatic engineering trade-offs.
+Currently working at **Zeroloop**, contributing to technical audits and automation solutions for third-party businesses.
+
+My engineering interests include:
+
+- **Backend Engineering:** API design, database modeling, transactions and backend architecture.
+- **System Reliability:** Idempotency, asynchronous processing, concurrency control and failure handling.
+- **Integrations & Automation:** External APIs, workflow automation and data processing.
+- **Software Quality:** Automated testing, maintainability and pragmatic technical decisions.
+
+I also have a background in frontend development, which allows me to understand complete application workflows while keeping my professional focus on backend engineering.
 
 ---
 
 ## Featured Projects
 
 ### 1. Job Tracker
-**Full-Stack Application · In Development** — [Repository](https://github.com/VittoLym/Job_Tracker) · [Live Demo](https://jobsstracker.netlify.app/)
 
-Centralizes job applications and integrates with Gmail to detect confirmations and recruitment status updates automatically.
+**Backend-focused Full-Stack Application · In Development**
 
-- **Idempotent Processing:** Prevents duplicate application records when processing repeated Gmail messages.
-- **Transactional Outbox:** Persists business events atomically alongside database updates.
-- **Resilient Queues:** Handles scheduled jobs, retries, and failures using BullMQ and Redis.
-- **Data Consistency:** Coordinates updates, history, and events inside PostgreSQL transactions.
-- **Architecture:** NestJS REST API paired with a Vue 3 + Pinia frontend.
+[Repository](https://github.com/VittoLym/Job_Tracker) · [Live Demo](https://jobsstracker.netlify.app/)
+
+A job application management platform that integrates with Gmail to automatically process recruitment emails and track application status changes.
+
+- **Idempotent Processing:** Prevents duplicate application processing when Gmail messages are received repeatedly.
+- **Transactional Outbox:** Designed to persist business events atomically with database changes.
+- **Asynchronous Processing:** Uses BullMQ and Redis for background jobs, retries and failure handling.
+- **Data Consistency:** Uses PostgreSQL transactions to coordinate application updates and related records.
+- **Architecture:** NestJS REST API with a Vue 3 + Pinia frontend.
 
 `NestJS` `TypeScript` `PostgreSQL` `Prisma` `Redis` `BullMQ` `Vue 3` `Docker` `Jest`
 
 ### 2. Scalable E-Commerce API
-**Multi-Service Backend Architecture** — [Repository](https://github.com/VittoLym/Scalable_ecommerce_api)
 
-A multi-service e-commerce backend exploring service communication, authentication, async messaging, and data consistency.
+**Multi-Service Backend Architecture**
 
-- **Concurrency Control:** Implements atomic stock reservation to prevent overselling.
-- **Hybrid Communication:** Combines synchronous HTTP with asynchronous RabbitMQ messaging.
-- **Auth & Security:** Includes refresh token rotation, session revocation, and audit logging.
-- **Data Ownership:** Separates PostgreSQL databases across core services.
-- **Testing & CI:** Automated test suites and workflows via Jest and GitHub Actions.
+[Repository](https://github.com/VittoLym/Scalable_ecommerce_api)
+
+A multi-service e-commerce backend exploring service communication, authentication, asynchronous messaging and data consistency.
+
+- **Concurrency Control:** Implements atomic stock reservation workflows.
+- **Hybrid Communication:** Combines synchronous HTTP communication with asynchronous RabbitMQ messaging.
+- **Authentication:** Refresh token rotation, session revocation and audit logging.
+- **Data Ownership:** Separate PostgreSQL databases across core services.
+- **Testing & CI:** Automated tests and GitHub Actions workflows.
 
 `NestJS` `TypeScript` `Prisma` `PostgreSQL` `RabbitMQ` `Redis` `Docker` `Jest`
 
 ### 3. Insights Engine
-**Repository Analysis & Developer Automation** — [Repository](https://github.com/VittoLym/insights_engine)
 
-A Python tool that analyzes GitHub repositories and turns engineering decisions and code patterns into technical content drafts.
+**Repository Analysis & Developer Automation**
 
-- **Static Analysis:** Extracts and evaluates code patterns across multiple languages.
-- **LLM Integration:** Generates technical posts and threads with configurable providers.
-- **Human-in-the-Loop:** Reviews and validates drafts before publication.
-- **Automated Visuals:** Renders code snippets as images using Playwright.
+[Repository](https://github.com/VittoLym/insights_engine)
 
-`Python` `Gemini API` `GitHub API` `Playwright` `Automation`
+A Python tool that analyzes GitHub repositories and transforms engineering patterns into technical content drafts.
+
+- Extracts and analyzes source code patterns.
+- Integrates with GitHub APIs and LLM providers.
+- Generates technical content for human review.
+- Renders code visuals using Playwright.
+
+`Python` `GitHub API` `Gemini API` `Playwright` `Automation`
 
 ### 4. ZeroLoop Job Hunter
-**Chrome Extension · Manifest V3** — [Repository](https://github.com/VittoLym/zeroloop-extension)
 
-Extracts job details from LinkedIn listings to streamline discovery and provide an initial job-matching experience.
+**Chrome Extension · Manifest V3**
 
-- **Robust Extraction:** Parses DOM data with fallback selectors across LinkedIn pages.
-- **User Experience:** Floating analysis panel, side panel, and local profile storage.
-- **Extensible Design:** Rule-based matching today, with backend integration planned.
+[Repository](https://github.com/VittoLym/zeroloop-extension)
+
+A browser extension that extracts job information from LinkedIn listings and streamlines the initial job-matching workflow.
+
+- Extracts job descriptions and listing information from page content.
+- Uses fallback selectors to handle different page structures.
+- Provides an interactive analysis interface.
+- Stores user profile information locally.
 
 `JavaScript` `Chrome Extensions API` `Manifest V3`
 
@@ -87,25 +107,32 @@ Extracts job details from LinkedIn listings to streamline discovery and provide 
 
 | Area | Technologies |
 | :--- | :--- |
-| **Backend** | Node.js, NestJS, Express, TypeScript, Python, REST APIs |
+| **Backend** | TypeScript, Node.js, NestJS, Express, Python, REST APIs |
 | **Databases** | PostgreSQL, MySQL, MongoDB, Redis, Prisma |
-| **Async & Architecture** | RabbitMQ, BullMQ, Event-Driven Architecture, Transactional Outbox, Idempotency |
-| **Frontend** | React, Next.js, Vue, Nuxt, Pinia, Tailwind CSS |
-| **Data & Automation** | Pandas, NumPy, Selenium, Playwright, OpenCV, Tesseract |
-| **DevOps & Observability** | Docker, Git, GitHub Actions, Linux, Prometheus, Pino |
-| **AI & Developer Tools** | OpenAI API, Gemini API, Claude, GitHub Copilot, Cursor |
+| **Async Processing** | BullMQ, RabbitMQ, Messaging, Transactional Outbox, Idempotency |
+| **Data & Automation** | Pandas, NumPy, Playwright, Selenium, OpenCV, Tesseract |
+| **Infrastructure** | Docker, Linux, Git, GitHub Actions |
+| **Frontend** | Vue, React, Next.js, Pinia, Tailwind CSS |
+| **Observability** | Prometheus, Pino |
 
 ---
 
-## Education & Certifications
+## Experience & Education
 
-- **Systems Engineering** — Universidad Champagnat *(4th Year · Expected Graduation: 2027)*
-- **AI Fluency** — Anthropic
+**Zeroloop** — Backend & Automation Engineering  
+Technical audits and automation solutions for third-party businesses.
+
+**Previous Experience:** Aviv · Dangelo · Grand Study LLC
+
+**Systems Engineering** — Universidad Champagnat  
+4th Year · Expected Graduation: 2027
+
+**AI Fluency** — Anthropic
 
 ---
 
 <div align="center">
 
-*Focused on taking ownership of complex backend systems, sound technical decisions, and reliable software.*
+*Building reliable software through sound engineering decisions and practical problem-solving.*
 
 </div>
